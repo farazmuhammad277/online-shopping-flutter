@@ -1,4 +1,6 @@
-# online-shopping-flutter
+﻿# online-shopping-flutter
+
+![App Preview](flutter_01.png)
 
 A Flutter e-commerce application built with **Clean Architecture**, **`flutter_bloc`**, **`get_it`** dependency injection, and **Firebase** services (`firebase_auth`, `cloud_firestore`, `firebase_storage`).
 
@@ -14,10 +16,11 @@ A Flutter e-commerce application built with **Clean Architecture**, **`flutter_b
 
 ```text
 lib/
-├── common/
-├── core/
-├── data/
-├── domain/
-├── presentation/
-├── main.dart
-└── service_locator.dart
+â”œâ”€â”€ common/
+â”œâ”€â”€ core/
+â”œâ”€â”€ data/
+â”œâ”€â”€ domain/
+â”œâ”€â”€ presentation/
+â”œâ”€â”€ main.dart
+â””â”€â”€ service_locator.dart
+
